@@ -1,0 +1,25 @@
+extends ../layout/page.pug
+
+block content
+  h1 Список пользователей
+
+  form(action="/users" method="GET")
+    .mb-3
+      label(for="term") Поиск пользователей
+      input#term.form-control(type="text" name="term" value=term placeholder="Введите имя пользователя")
+    button.btn.btn-primary(type="submit") Найти
+
+  if users.length > 0
+    table.table.table-striped
+      thead
+        tr
+          th Имя пользователя
+          th Электронная почта
+          th Просмотр
+      tbody
+        each user in users
+          tr
+            td= user.username
+            td= user.email
+            td
+              a(href="/users/" + user.id) Подробнее

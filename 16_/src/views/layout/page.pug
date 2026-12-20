@@ -1,0 +1,16 @@
+html
+  head
+    title My Site
+  body
+    p
+      a(href="/") Главная
+
+    if success
+      each message in success
+        p= message
+
+    if error
+      each message in error
+        p= message
+
+    block content

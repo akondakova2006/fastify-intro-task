@@ -1,0 +1,11 @@
+extends ../layout/page.pug
+
+block content
+  .container.mt-4
+    h1.mb-3= post.title
+
+    .card
+      .card-body
+        p.card-text= post.body
+
+    a.btn.btn-primary.mt-3(href="/posts") Вернуться к списку постов

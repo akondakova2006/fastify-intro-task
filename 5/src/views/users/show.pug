@@ -1,0 +1,17 @@
+doctype html
+html
+  head
+    meta(charset="utf-8")
+    title User
+  body
+    h1= user.username
+
+    p
+      strong ID:
+      = " " + user.id
+
+    p
+      strong Email:
+      = " " + user.email
+
+    a(href="/users") Back to users

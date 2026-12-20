@@ -1,0 +1,15 @@
+
+extends ../layout/page.pug
+
+block content
+  h1= user.username
+
+  p
+    strong ID:
+    = " " + user.id
+
+  p
+    strong Email:
+    = " " + user.email
+
+  a(href="/users") Вернуться к списку пользователей
